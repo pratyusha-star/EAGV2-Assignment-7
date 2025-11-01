@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page Memory</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div class="brand">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M6 3h12a1 1 0 0 1 1 1v16l-7-3-7 3V4a1 1 0 0 1 1-1z" fill="white" fill-opacity="0.9"/>
+          </svg>
+          <span>Page Memory</span>
+        </div>
+        <div class="subtext">Remember pages and jump to what matters</div>
+      </div>
+      <div class="card">
+        <div class="row controls">
+          <button id="rememberBtn" class="primary">
+            <span class="btn-icon" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M6 2h12a1 1 0 0 1 1 1v18l-7-3-7 3V3a1 1 0 0 1 1-1z" fill="currentColor"/>
+              </svg>
+            </span>
+            Remember this page
+          </button>
+        </div>
+        <div class="row search">
+          <input id="query" type="text" placeholder="Search your memory..." />
+          <button id="searchBtn" class="secondary">
+            <span class="btn-icon" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M11 4a7 7 0 1 1 0 14 7 7 0 0 1 0-14zm0 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm9.707 14.293-3.387-3.387a1 1 0 1 0-1.414 1.414l3.387 3.387a1 1 0 0 0 1.414-1.414z" fill="currentColor"/>
+              </svg>
+            </span>
+            Search
+          </button>
+        </div>
+        <ul id="results" class="results"></ul>
+        <div id="status" class="status"></div>
+        <div class="hint">Press Enter to open the top match</div>
+      </div>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+  </html>
+
+
